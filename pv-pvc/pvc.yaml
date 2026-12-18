@@ -17,7 +17,7 @@ spec:
 
 
 
-kind: PersistentVolumeClaim: hum storage maang rahe hain
-accessModes: PV jaisa hi hona chahiye
-storageClassName: manual: PV wala hi naam, match hona zaroori hai
-requests.storage: 500Mi: hamein 500MB chahiye (PV 1Gi ka hai, to chalega)
+- kind: PersistentVolumeClaim: We are requesting storage from a Persistent Volume (PV).
+- accessModes: The access mode should match the PV's access mode.
+- storageClassName: manual: It should have the same storage class name as the PV. Matching is required for binding.
+- requests.storage: 500Mi: We are requesting 500 MiB of storage. Since the PV has a capacity of 1Gi, the request can be fulfilled.
