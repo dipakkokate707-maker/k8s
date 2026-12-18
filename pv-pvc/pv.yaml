@@ -11,3 +11,20 @@ spec:
   storageClassName: manual
   hostPath:
     path: /mnt/data
+
+
+
+
+
+
+
+
+
+
+kind: PersistentVolume: hum PV bana rahe hain
+name: my-pv: PV ka naam
+capacity.storage: 1Gi: total size 1GB
+accessModes: ReadWriteOnce: ek node read-write karega
+persistentVolumeReclaimPolicy: Retain: PVC hatne par bhi data bachega
+storageClassName: manual: ek label, PVC mein bhi yahi likhna hoga tabhi dono judenge
+hostPath.path: /mnt/data: node ke andar yahan data store hoga
