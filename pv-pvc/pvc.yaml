@@ -9,3 +9,15 @@ spec:
   resources:
     requests:
       storage: 500Mi
+
+
+
+
+
+
+
+
+kind: PersistentVolumeClaim: hum storage maang rahe hain
+accessModes: PV jaisa hi hona chahiye
+storageClassName: manual: PV wala hi naam, match hona zaroori hai
+requests.storage: 500Mi: hamein 500MB chahiye (PV 1Gi ka hai, to chalega)
