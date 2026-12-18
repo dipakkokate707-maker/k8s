@@ -1,0 +1,26 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-pod
+spec:
+  containers:
+    - name: app
+      image: nginx
+      volumeMounts:
+        - mountPath: /usr/share/nginx/html
+          name: my-storage
+  volumes:
+    - name: my-storage
+      persistentVolumeClaim:
+        claimName: my-pvc
+
+
+
+
+
+
+        
+image: nginx: nginx web server chalega
+volumes: Pod ko batate hain ki ye storage PVC my-pvc se aayega
+volumeMounts: wo storage container ke andar /usr/share/nginx/html par dikhega
+name: my-storage: volumes aur volumeMounts mein same naam hona chahiye, ye dono ko jodta hai
