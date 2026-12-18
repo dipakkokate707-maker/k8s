@@ -20,7 +20,7 @@ spec:
 
 
         
-image: nginx: nginx web server chalega
-volumes: Pod ko batate hain ki ye storage PVC my-pvc se aayega
-volumeMounts: wo storage container ke andar /usr/share/nginx/html par dikhega
-name: my-storage: volumes aur volumeMounts mein same naam hona chahiye, ye dono ko jodta hai
+- image: nginx: Runs the Nginx web server.
+- volumes: Tells the Pod that the storage will come from the PVC named my-pvc.
+- volumeMounts: Makes that storage available inside the container at /usr/share/nginx/html.
+- name: my-storage: The name must be the same in both volumes and volumeMounts. It connects the volume to the container.
