@@ -21,10 +21,10 @@ spec:
 
 
 
-kind: PersistentVolume: hum PV bana rahe hain
-name: my-pv: PV ka naam
-capacity.storage: 1Gi: total size 1GB
-accessModes: ReadWriteOnce: ek node read-write karega
-persistentVolumeReclaimPolicy: Retain: PVC hatne par bhi data bachega
-storageClassName: manual: ek label, PVC mein bhi yahi likhna hoga tabhi dono judenge
-hostPath.path: /mnt/data: node ke andar yahan data store hoga
+- kind: PersistentVolume: We are creating a Persistent Volume (PV).
+- name: my-pv: The name of the Persistent Volume.
+- capacity.storage: 1Gi: The total storage capacity is 1 GB (1 GiB).
+- accessModes: ReadWriteOnce: The volume can be mounted as read-write by one node at a time.
+- persistentVolumeReclaimPolicy: Retain: The data will remain even after the PVC is deleted.
+- storageClassName: manual: A storage class name. The PVC must use the same storage class name so that they can bind together.
+- hostPath.path: /mnt/data: Data will be stored at this location on the Kubernetes node.
