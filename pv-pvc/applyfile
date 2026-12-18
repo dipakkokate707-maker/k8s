@@ -1,0 +1,34 @@
+kubectl apply -f pv.yaml
+kubectl get pv            use to apply pv.yaml file
+
+-------------------------------------------------------------------------------
+
+kubectl apply -f pvc.yaml
+kubectl get pvc
+kubectl get pv                    use to apply pvc file
+
+--------------------------------------------------------------------------------
+
+kubectl apply -f pod.yaml
+kubectl get pods             use to apply pod.yaml file
+
+--------------------------------------------------------------------------------
+
+kubectl exec my-pod -- sh -c 'echo "Hello PV" > /usr/share/nginx/html/index.html'   enter in the pod and write data in the index.htmlfile
+kubectl exec my-pod -- cat /usr/share/nginx/html/index.html                          cheack data
+
+--------------------------------------------------------------------------------
+
+kubectl delete pod my-pod
+kubectl get pods                       delete pod
+
+--------------------------------------------------------------------------------
+
+kubectl delete pod my-pod
+kubectl get pods                                create again
+
+--------------------------------------------------------------------------------
+
+kubectl exec my-pod -- cat /usr/share/nginx/html/index.html 
+
+--------------------------------------------------------------------------------
